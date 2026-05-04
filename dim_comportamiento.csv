@@ -1,0 +1,311 @@
+id_comportamiento,horas_uso_label,horas_midpoint,freq_distraccion,week_without_social,morning_scroll,awareness_category,attention_monetized,primary_use,num_plataformas
+0,Less than 2,1,Sometimes,Yes,No,Moderately Aware,No,"Social Media, News",4
+1,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"News, Social Media, Gaming",3
+2,6-8,7,Rarely,No,No,Moderately Aware,Yes,"Studying/Work, News",4
+3,Less than 2,1,Often,Yes,Yes,Moderately Aware,No,"Gaming, News, Shopping",4
+4,2-4,3,Rarely,No,No,Highly Aware,Yes,"Entertainment, Social Media, Gaming",4
+5,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Entertainment, Social Media",2
+6,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Studying/Work, Entertainment, Gaming",3
+7,6-8,7,Very Often,No,Yes,Moderately Aware,Yes,"Gaming, News, Studying/Work",4
+8,2-4,3,Often,Yes,No,Highly Aware,Yes,"News, Shopping",3
+9,2-4,3,Rarely,No,No,Highly Aware,Yes,"Shopping, Gaming, News",3
+10,4-6,5,Sometimes,No,Yes,Unaware,No,"Entertainment, News",4
+11,More than 8,9,Sometimes,Yes,Yes,Unaware,Yes,"Studying/Work, Entertainment, Gaming",3
+12,Less than 2,1,Rarely,Yes,No,Highly Aware,Yes,"Gaming, Studying/Work",4
+13,Less than 2,1,Rarely,Yes,Yes,Highly Aware,Yes,"Studying/Work, News",3
+14,6-8,7,Sometimes,No,Yes,Moderately Aware,Yes,"News, Entertainment, Gaming",4
+15,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Social Media, Studying/Work",3
+16,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",2
+17,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Social Media, Shopping, Studying/Work",4
+18,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Shopping, Social Media, News",3
+19,6-8,7,Sometimes,Yes,Yes,Moderately Aware,Yes,"Studying/Work, Shopping, News",3
+20,2-4,3,Often,No,No,Highly Aware,Yes,"Entertainment, Social Media",4
+21,Less than 2,1,Never,No,Yes,Highly Aware,Yes,"Shopping, News",4
+22,6-8,7,Often,Yes,No,Moderately Aware,Yes,"Gaming, Shopping",4
+23,More than 8,9,Often,Yes,No,Unaware,Yes,"Shopping, News",4
+24,2-4,3,Very Often,No,Yes,Highly Aware,Yes,"Gaming, Social Media, News",4
+25,More than 8,9,Often,No,Yes,Unaware,Yes,"Social Media, News",2
+26,4-6,5,Often,Yes,Yes,Unaware,No,"News, Gaming, Entertainment",3
+27,2-4,3,Very Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Gaming",3
+28,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Gaming, Social Media, News",3
+29,2-4,3,Rarely,No,No,Moderately Aware,No,"Gaming, Entertainment",4
+30,Less than 2,1,Very Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work, Social Media",4
+31,4-6,5,Often,No,Yes,Unaware,No,"Gaming, Social Media",4
+32,6-8,7,Rarely,No,No,Moderately Aware,Yes,"Gaming, News",4
+33,More than 8,9,Often,No,No,Unaware,Yes,"News, Shopping",4
+34,6-8,7,Often,Yes,Yes,Moderately Aware,Yes,"Social Media, Entertainment, Gaming",3
+35,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Studying/Work, Gaming, News",4
+36,4-6,5,Often,No,No,Moderately Aware,Yes,"News, Shopping, Social Media",3
+37,More than 8,9,Sometimes,Yes,No,Unaware,No,"Entertainment, News, Gaming",4
+38,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Social Media, Shopping",3
+39,More than 8,9,Sometimes,Yes,No,Unaware,Yes,"Social Media, News",4
+40,2-4,3,Often,Yes,Yes,Highly Aware,Yes,"News, Shopping",3
+41,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"Social Media, News",3
+42,2-4,3,Often,No,No,Highly Aware,Yes,"News, Social Media",3
+43,2-4,3,Rarely,No,No,Highly Aware,Yes,"Entertainment, Shopping",4
+44,6-8,7,Very Often,Yes,Yes,Moderately Aware,Yes,"Studying/Work, News",4
+45,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Studying/Work, News, Gaming",4
+46,6-8,7,Often,No,No,Moderately Aware,Yes,"Studying/Work, Entertainment",2
+47,4-6,5,Sometimes,No,Yes,Unaware,No,"News, Studying/Work",4
+48,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Studying/Work, News, Gaming",4
+49,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Studying/Work, Shopping",2
+50,6-8,7,Rarely,No,No,Moderately Aware,Yes,"Studying/Work, Entertainment, Gaming",4
+51,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,"Entertainment, Gaming",4
+52,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,"Social Media, Gaming",4
+53,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"Shopping, Studying/Work, Entertainment",3
+54,Less than 2,1,Sometimes,Yes,Yes,Moderately Aware,No,"Studying/Work, Shopping",3
+55,Less than 2,1,Never,No,Yes,Highly Aware,Yes,"Shopping, Gaming",2
+56,4-6,5,Very Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Shopping",3
+57,More than 8,9,Sometimes,Yes,No,Unaware,Yes,"Shopping, News, Studying/Work",4
+58,4-6,5,Sometimes,No,Yes,Moderately Aware,Yes,"Entertainment, Studying/Work",3
+59,Less than 2,1,Often,Yes,Yes,Highly Aware,Yes,"Gaming, Studying/Work",2
+60,2-4,3,Often,No,Yes,Moderately Aware,No,"News, Entertainment, Shopping",2
+61,4-6,5,Sometimes,Yes,Yes,Unaware,No,"Shopping, Studying/Work",4
+62,6-8,7,Sometimes,Yes,Yes,Moderately Aware,Yes,"Studying/Work, Social Media",4
+63,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",3
+64,Less than 2,1,Very Often,Yes,Yes,Highly Aware,Yes,"Shopping, Gaming, Social Media",2
+65,4-6,5,Often,No,No,Moderately Aware,Yes,"Shopping, News",4
+66,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Shopping, News, Entertainment",4
+67,6-8,7,Often,Yes,No,Moderately Aware,Yes,"Shopping, Social Media, Gaming",3
+68,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"News, Gaming",2
+69,6-8,7,Very Often,No,Yes,Moderately Aware,Yes,"Shopping, Studying/Work",3
+70,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Social Media, News",4
+71,Less than 2,1,Often,Yes,No,Highly Aware,Yes,"News, Gaming, Social Media",2
+72,2-4,3,Often,Yes,No,Highly Aware,Yes,"News, Shopping",4
+73,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Studying/Work, Social Media",4
+74,2-4,3,Rarely,No,No,Highly Aware,Yes,"News, Shopping, Gaming",3
+75,4-6,5,Often,No,No,Unaware,No,"Gaming, Shopping",4
+76,6-8,7,Often,Yes,No,Moderately Aware,Yes,"Gaming, Shopping",2
+77,6-8,7,Often,Yes,No,Moderately Aware,Yes,"Gaming, Social Media",2
+78,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Shopping, Studying/Work",2
+79,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Social Media, Shopping, Studying/Work",2
+80,2-4,3,Sometimes,No,No,Moderately Aware,No,"Entertainment, News, Studying/Work",4
+81,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"News, Gaming",2
+82,2-4,3,Often,No,Yes,Highly Aware,Yes,"Gaming, Social Media",3
+83,2-4,3,Very Often,Yes,Yes,Highly Aware,Yes,"Gaming, Studying/Work, Entertainment",4
+84,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Gaming, Shopping",2
+85,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"Shopping, Social Media",3
+86,Less than 2,1,Never,Yes,Yes,Highly Aware,Yes,"Social Media, Studying/Work, Entertainment",2
+87,6-8,7,Often,No,No,Moderately Aware,Yes,"News, Shopping, Gaming",3
+88,6-8,7,Sometimes,Yes,No,Unaware,No,"Shopping, Studying/Work, Social Media",4
+89,Less than 2,1,Rarely,Yes,Yes,Highly Aware,Yes,"Shopping, Studying/Work, Social Media",3
+90,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"News, Social Media",3
+91,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Shopping, News",2
+92,Less than 2,1,Often,Yes,Yes,Moderately Aware,No,"Entertainment, Social Media, Gaming",2
+93,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Gaming, Studying/Work",4
+94,Less than 2,1,Often,Yes,Yes,Highly Aware,Yes,"Social Media, Shopping, Gaming",3
+95,4-6,5,Often,Yes,No,Moderately Aware,Yes,"News, Studying/Work",4
+96,2-4,3,Rarely,No,No,Moderately Aware,No,"News, Gaming",2
+97,2-4,3,Never,No,Yes,Moderately Aware,No,"Studying/Work, Social Media",3
+98,4-6,5,Often,No,No,Moderately Aware,Yes,"Shopping, Studying/Work",4
+99,Less than 2,1,Often,No,No,Moderately Aware,No,"Gaming, Studying/Work",3
+100,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Social Media, Entertainment",4
+101,4-6,5,Often,No,No,Unaware,No,"Entertainment, News",4
+102,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Shopping, Entertainment",3
+103,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"News, Social Media, Shopping",4
+104,6-8,7,Often,No,No,Moderately Aware,Yes,"Entertainment, Gaming, Shopping",2
+105,More than 8,9,Often,No,No,Unaware,No,"Entertainment, News",3
+106,6-8,7,Often,Yes,Yes,Moderately Aware,Yes,"Social Media, News, Entertainment",4
+107,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"News, Entertainment, Studying/Work",3
+108,More than 8,9,Rarely,No,Yes,Unaware,Yes,"Studying/Work, News",4
+109,2-4,3,Sometimes,Yes,Yes,Moderately Aware,No,"Shopping, Entertainment",3
+110,2-4,3,Often,Yes,Yes,Highly Aware,Yes,"Social Media, News",4
+111,6-8,7,Often,No,Yes,Moderately Aware,Yes,"News, Studying/Work",4
+112,Less than 2,1,Very Often,Yes,Yes,Highly Aware,Yes,"Shopping, News",4
+113,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Studying/Work, Social Media, News",4
+114,Less than 2,1,Sometimes,No,Yes,Highly Aware,Yes,"Shopping, Gaming",3
+115,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Shopping, Studying/Work, News",4
+116,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Entertainment, Shopping",4
+117,6-8,7,Very Often,Yes,Yes,Moderately Aware,Yes,"Studying/Work, Entertainment",4
+118,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"News, Social Media, Studying/Work",4
+119,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"News, Entertainment, Gaming",2
+120,2-4,3,Often,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work, News",2
+121,4-6,5,Sometimes,Yes,Yes,Unaware,No,"Social Media, Entertainment",3
+122,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Studying/Work, Gaming",4
+123,6-8,7,Rarely,Yes,No,Moderately Aware,Yes,"Gaming, Entertainment, Shopping",4
+124,More than 8,9,Often,Yes,No,Unaware,Yes,"News, Entertainment, Gaming",3
+125,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Gaming, News",4
+126,More than 8,9,Sometimes,Yes,Yes,Unaware,Yes,"Shopping, Gaming, Social Media",4
+127,6-8,7,Often,Yes,No,Unaware,No,"News, Social Media, Shopping",4
+128,More than 8,9,Rarely,No,No,Unaware,Yes,"Shopping, Studying/Work",3
+129,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Social Media, Entertainment, Gaming",3
+130,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Gaming, Shopping",4
+131,4-6,5,Often,No,No,Moderately Aware,Yes,"Shopping, Entertainment",4
+132,4-6,5,Often,No,No,Moderately Aware,Yes,"Studying/Work, Gaming, News",2
+133,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Studying/Work, Shopping",3
+134,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Shopping, News, Social Media",4
+135,2-4,3,Often,No,No,Highly Aware,Yes,"Gaming, News",4
+136,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Studying/Work, News, Shopping",3
+137,6-8,7,Very Often,No,No,Unaware,No,"Shopping, News, Gaming",4
+138,More than 8,9,Sometimes,Yes,No,Unaware,Yes,"Shopping, Entertainment",3
+139,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Gaming, Studying/Work, Social Media",3
+140,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,"Social Media, Gaming",3
+141,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Shopping, Studying/Work, Social Media",4
+142,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work, Social Media",3
+143,2-4,3,Never,Yes,No,Moderately Aware,No,"Gaming, News, Social Media",4
+144,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"Gaming, Social Media, Entertainment",4
+145,6-8,7,Sometimes,Yes,Yes,Moderately Aware,Yes,"Social Media, Entertainment, Shopping",4
+146,4-6,5,Often,No,No,Moderately Aware,Yes,"Entertainment, Gaming, Shopping",3
+147,4-6,5,Often,No,Yes,Moderately Aware,Yes,"Gaming, Entertainment",2
+148,4-6,5,Often,Yes,No,Moderately Aware,Yes,"News, Shopping",2
+149,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"News, Entertainment, Shopping",4
+150,2-4,3,Often,No,No,Highly Aware,Yes,"Studying/Work, Entertainment",4
+151,4-6,5,Often,No,No,Unaware,No,"News, Gaming, Shopping",2
+152,4-6,5,Rarely,No,No,Moderately Aware,Yes,"Studying/Work, Gaming",4
+153,Less than 2,1,Very Often,No,Yes,Moderately Aware,No,"News, Shopping, Gaming",3
+154,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"News, Social Media",3
+155,4-6,5,Often,No,Yes,Moderately Aware,Yes,"News, Gaming, Entertainment",3
+156,More than 8,9,Often,Yes,No,Unaware,Yes,"Studying/Work, Shopping",3
+157,2-4,3,Often,Yes,No,Highly Aware,Yes,"Gaming, Social Media",4
+158,2-4,3,Often,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Shopping",4
+159,2-4,3,Very Often,No,Yes,Highly Aware,Yes,"Studying/Work, Gaming, News",2
+160,2-4,3,Often,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work, Social Media",2
+161,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Shopping, Entertainment, Social Media",4
+162,2-4,3,Often,No,Yes,Highly Aware,Yes,"Social Media, Gaming",3
+163,More than 8,9,Often,Yes,No,Unaware,Yes,"Gaming, Studying/Work, Entertainment",4
+164,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Entertainment, Gaming",3
+165,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,"Studying/Work, Shopping",4
+166,Less than 2,1,Rarely,No,Yes,Highly Aware,Yes,"Gaming, Social Media, Entertainment",3
+167,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Gaming, News, Entertainment",3
+168,4-6,5,Very Often,Yes,Yes,Unaware,No,"Gaming, Shopping, Social Media",4
+169,2-4,3,Often,No,Yes,Highly Aware,Yes,"Shopping, Entertainment",3
+170,2-4,3,Sometimes,No,Yes,Moderately Aware,No,"Studying/Work, Entertainment, Shopping",2
+171,Less than 2,1,Often,Yes,Yes,Moderately Aware,No,"Social Media, Entertainment, Studying/Work",4
+172,More than 8,9,Sometimes,Yes,No,Unaware,No,"Gaming, Shopping",4
+173,4-6,5,Rarely,No,Yes,Moderately Aware,Yes,"Gaming, Social Media",4
+174,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"Studying/Work, News",3
+175,6-8,7,Sometimes,Yes,Yes,Unaware,No,"Shopping, Studying/Work, Entertainment",2
+176,4-6,5,Rarely,No,No,Moderately Aware,Yes,"Social Media, Shopping",4
+177,More than 8,9,Often,Yes,Yes,Unaware,Yes,"Gaming, Social Media, Studying/Work",2
+178,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Shopping, News, Social Media",3
+179,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Gaming, Shopping",4
+180,4-6,5,Sometimes,Yes,No,Unaware,No,"Shopping, Gaming, Studying/Work",3
+181,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Social Media, Studying/Work",2
+182,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Shopping, News",3
+183,2-4,3,Very Often,Yes,No,Highly Aware,Yes,"Social Media, Shopping",3
+184,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Social Media, Shopping",2
+185,6-8,7,Often,Yes,No,Moderately Aware,Yes,"News, Social Media",3
+186,More than 8,9,Sometimes,No,No,Unaware,Yes,"Social Media, Entertainment, Shopping",4
+187,2-4,3,Very Often,No,No,Highly Aware,Yes,"Entertainment, Gaming",4
+188,4-6,5,Rarely,Yes,Yes,Moderately Aware,Yes,"News, Entertainment",2
+189,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,"Gaming, Shopping, Social Media",3
+190,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"Studying/Work, Shopping, Gaming",4
+191,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Studying/Work, Gaming",3
+192,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"News, Studying/Work, Shopping",3
+193,More than 8,9,Sometimes,Yes,No,Unaware,Yes,"Shopping, News, Gaming",3
+194,4-6,5,Never,No,Yes,Moderately Aware,Yes,"News, Social Media, Entertainment",2
+195,2-4,3,Rarely,Yes,No,Moderately Aware,No,"Shopping, Entertainment",4
+196,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,"Social Media, Entertainment",4
+197,2-4,3,Often,No,Yes,Highly Aware,Yes,"Social Media, Entertainment, Shopping",3
+198,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Social Media, Entertainment",3
+199,Less than 2,1,Sometimes,No,No,Highly Aware,Yes,"Shopping, News, Gaming",3
+0,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,Entertainment,2
+1,6-8,7,Often,Yes,No,Moderately Aware,Yes,"Social Media, Studying/Work, Shopping",2
+2,2-4,3,Rarely,Yes,No,Highly Aware,Yes,"Studying/Work, Shopping",3
+3,2-4,3,Rarely,No,Yes,Highly Aware,Yes,Entertainment,4
+4,6-8,7,Often,No,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",3
+5,6-8,7,Very Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",3
+6,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work",4
+7,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",3
+8,2-4,3,Often,Yes,Yes,Moderately Aware,No,"Entertainment, Social Media, Studying/Work",4
+9,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work, Gaming",4
+10,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work, Shopping, Gaming",2
+11,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work",4
+12,6-8,7,Often,No,No,Moderately Aware,Yes,Entertainment,2
+13,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+14,4-6,5,Very Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Studying/Work, Shopping, News",4
+15,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+16,Less than 2,1,Rarely,Yes,No,Moderately Aware,No,"Entertainment, Studying/Work",2
+17,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work",4
+18,6-8,7,Sometimes,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+19,2-4,3,Often,No,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",3
+20,6-8,7,Often,No,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+21,2-4,3,Often,No,No,Moderately Aware,No,Social Media,4
+22,4-6,5,Very Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",4
+23,2-4,3,Often,Yes,Yes,Highly Aware,Yes,"Social Media, Studying/Work",3
+24,More than 8,9,Sometimes,No,No,Unaware,Yes,"Entertainment, Studying/Work",2
+25,4-6,5,Rarely,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work, Shopping, News, Gaming",2
+26,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Social Media",4
+27,6-8,7,Sometimes,No,No,Moderately Aware,Yes,"Studying/Work, Gaming",3
+28,Less than 2,1,Sometimes,No,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, News",2
+29,4-6,5,Sometimes,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+30,6-8,7,Often,No,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",4
+31,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+32,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work",4
+33,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Social Media, Studying/Work",4
+34,4-6,5,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",3
+35,4-6,5,Often,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work, Shopping",4
+36,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work",3
+37,4-6,5,Sometimes,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+38,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",4
+39,2-4,3,Sometimes,No,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",3
+40,More than 8,9,Sometimes,No,Yes,Unaware,Yes,"Entertainment, Social Media, Studying/Work",4
+41,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, Gaming",4
+42,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+43,4-6,5,Often,No,Yes,Unaware,No,"Studying/Work, News",4
+44,2-4,3,Rarely,Yes,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work",3
+45,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",4
+46,4-6,5,Very Often,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work",3
+47,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work",3
+48,4-6,5,Rarely,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work, Shopping",2
+49,Less than 2,1,Sometimes,Yes,Yes,Moderately Aware,No,"Entertainment, Social Media, Studying/Work, Shopping, News",4
+50,Less than 2,1,Very Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",2
+51,Less than 2,1,Rarely,Yes,No,Moderately Aware,No,"Social Media, Studying/Work",2
+52,Less than 2,1,Rarely,Yes,No,Moderately Aware,No,"Social Media, Studying/Work, News",3
+53,2-4,3,Very Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, News",4
+54,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, News",3
+55,Less than 2,1,Often,Yes,No,Highly Aware,Yes,"Entertainment, Studying/Work",4
+56,2-4,3,Rarely,Yes,No,Moderately Aware,No,"Entertainment, Social Media, Studying/Work, News",4
+57,2-4,3,Often,No,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+58,Less than 2,1,Rarely,Yes,No,Highly Aware,Yes,Studying/Work,2
+59,More than 8,9,Very Often,No,Yes,Unaware,Yes,"Entertainment, Social Media, Studying/Work",3
+60,2-4,3,Often,No,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",3
+61,6-8,7,Sometimes,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",4
+62,4-6,5,Often,No,No,Moderately Aware,Yes,"Entertainment, Studying/Work",3
+63,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,Studying/Work,1
+64,4-6,5,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, News",4
+65,2-4,3,Sometimes,No,No,Moderately Aware,No,"Entertainment, Studying/Work, Shopping, News",4
+66,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",3
+67,6-8,7,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work, News",2
+68,4-6,5,Often,Yes,Yes,Unaware,No,"Entertainment, Social Media, Studying/Work",3
+69,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work, News",3
+70,Less than 2,1,Rarely,Yes,No,Highly Aware,Yes,Studying/Work,1
+71,2-4,3,Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Social Media, Shopping, News",4
+72,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+73,2-4,3,Often,No,Yes,Highly Aware,Yes,"Entertainment, Studying/Work, Shopping",4
+74,2-4,3,Sometimes,Yes,Yes,Highly Aware,Yes,Entertainment,2
+75,6-8,7,Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, News",2
+76,2-4,3,Often,No,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+77,4-6,5,Often,Yes,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, News",3
+78,4-6,5,Sometimes,No,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",2
+79,More than 8,9,Very Often,No,Yes,Unaware,Yes,"Entertainment, Social Media, News",4
+80,2-4,3,Rarely,No,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",3
+81,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Gaming",4
+82,Less than 2,1,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work",3
+83,2-4,3,Sometimes,Yes,No,Moderately Aware,No,"Entertainment, Social Media, Studying/Work",2
+84,2-4,3,Sometimes,No,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",3
+85,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,Entertainment,3
+86,4-6,5,Sometimes,Yes,Yes,Unaware,No,"Entertainment, Social Media, Studying/Work, Shopping, Gaming",2
+87,4-6,5,Sometimes,Yes,No,Moderately Aware,Yes,"Entertainment, Studying/Work",3
+88,Less than 2,1,Rarely,Yes,Yes,Highly Aware,Yes,"Entertainment, Studying/Work",2
+89,6-8,7,Sometimes,Yes,No,Unaware,No,"Entertainment, Social Media, Studying/Work, Shopping, News, Gaming",4
+90,4-6,5,Sometimes,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping",4
+91,4-6,5,Often,No,No,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",2
+92,More than 8,9,Often,Yes,No,Unaware,Yes,"Entertainment, Social Media, Studying/Work",4
+93,2-4,3,Rarely,No,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work",3
+94,4-6,5,Sometimes,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media",4
+95,4-6,5,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Studying/Work",4
+96,2-4,3,Often,Yes,Yes,Highly Aware,Yes,"Entertainment, Social Media",4
+97,6-8,7,Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Studying/Work",4
+98,4-6,5,Rarely,No,No,Unaware,No,"Entertainment, Studying/Work, News",2
+99,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Shopping, Gaming",4
+100,6-8,7,Often,No,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Gaming",4
+101,2-4,3,Sometimes,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, News",4
+102,2-4,3,Often,No,Yes,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+103,6-8,7,Very Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work, Gaming",4
+104,Less than 2,1,Never,Yes,No,Moderately Aware,No,"Studying/Work, Shopping",2
+105,2-4,3,Often,Yes,No,Highly Aware,Yes,"Entertainment, Social Media, Studying/Work, News",4
+106,4-6,5,Often,Yes,Yes,Moderately Aware,Yes,"Entertainment, Social Media, Studying/Work",4
+107,More than 8,9,Often,No,No,Unaware,Yes,"Entertainment, Social Media, Studying/Work",4
+108,4-6,5,Sometimes,Yes,Yes,Moderately Aware,Yes,"Entertainment, Shopping",3
+109,Less than 2,1,Sometimes,Yes,Yes,Highly Aware,Yes,Studying/Work,3

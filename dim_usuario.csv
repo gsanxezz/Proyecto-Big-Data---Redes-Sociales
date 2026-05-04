@@ -1,0 +1,311 @@
+id_usuario,edad_grupo,ocupacion,dispositivo_principal,scroll_matutino,suscripcion_premium
+0,18-24,Student,Smartphone,No,No
+1,18-24,Working Professional,Smartphone,No,No
+2,18-24,Student,Smartphone,No,No
+3,35-44,Student,Laptop/Computer,Yes,No
+4,25-34,Working Professional,Smartphone,No,Yes
+5,18-24,Student,Laptop/Computer,No,Yes
+6,18-24,Student,Smartphone,No,No
+7,18-24,Student,Smartphone,Yes,Yes
+8,18-24,Student,Smartphone,No,Yes
+9,18-24,Student,Smartphone,No,No
+10,18-24,Student,Tablet/iPad,Yes,No
+11,25-34,Student,Smartphone,Yes,No
+12,18-24,Working Professional,Smartphone,No,Yes
+13,18-24,Student,Smartphone,Yes,No
+14,18-24,Student,Smartphone,Yes,No
+15,18-24,Student,Laptop/Computer,Yes,No
+16,45-54,Student,Smartphone,Yes,No
+17,18-24,Student,Smartphone,No,Yes
+18,18-24,Student,Smartphone,No,No
+19,18-24,Student,Smartphone,Yes,No
+20,18-24,Student,Smartphone,No,Yes
+21,55+,Student,Smartphone,Yes,No
+22,18-24,Student,Laptop/Computer,No,Yes
+23,25-34,Student,Smartphone,No,No
+24,18-24,Student,Smartphone,Yes,No
+25,55+,Student,Smartphone,Yes,No
+26,18-24,Student,Laptop/Computer,Yes,No
+27,18-24,Student,Smartphone,Yes,No
+28,25-34,Student,Tablet/iPad,No,Yes
+29,18-24,Student,Smartphone,No,No
+30,18-24,Student,Smartphone,Yes,No
+31,18-24,Student,Smartphone,Yes,No
+32,25-34,Student,Smartphone,No,Yes
+33,18-24,Working Professional,Laptop/Computer,No,No
+34,18-24,Student,Laptop/Computer,Yes,No
+35,18-24,Student,Smartphone,No,No
+36,25-34,Student,Smartphone,No,Yes
+37,45-54,Student,Smartphone,No,Yes
+38,18-24,Student,Smartphone,No,No
+39,55+,Student,Smartphone,No,Yes
+40,25-34,Student,Smartphone,Yes,Yes
+41,18-24,Student,Smartphone,Yes,Yes
+42,18-24,Student,Smartphone,No,Yes
+43,25-34,Student,Smartphone,No,No
+44,18-24,Student,Laptop/Computer,Yes,No
+45,55+,Student,Smartphone,No,Yes
+46,18-24,Student,Laptop/Computer,No,No
+47,55+,Student,Smartphone,Yes,No
+48,18-24,Student,Laptop/Computer,No,No
+49,18-24,Student,Smartphone,No,No
+50,18-24,Student,Smartphone,No,Yes
+51,18-24,Student,Smartphone,Yes,No
+52,18-24,Student,Smartphone,No,No
+53,18-24,Student,Smartphone,Yes,No
+54,25-34,Student,Smartphone,Yes,No
+55,18-24,Student,Laptop/Computer,Yes,No
+56,18-24,Student,Smartphone,Yes,Yes
+57,18-24,Student,Laptop/Computer,No,Yes
+58,18-24,Student,Laptop/Computer,Yes,No
+59,18-24,Working Professional,Laptop/Computer,Yes,No
+60,18-24,Student,Laptop/Computer,Yes,No
+61,18-24,Student,Smartphone,Yes,No
+62,18-24,Student,Laptop/Computer,Yes,No
+63,45-54,Student,Laptop/Computer,Yes,No
+64,18-24,Student,Smartphone,Yes,No
+65,18-24,Student,Smartphone,No,No
+66,25-34,Student,Smartphone,No,No
+67,25-34,Student,Smartphone,No,No
+68,18-24,Student,Smartphone,Yes,No
+69,18-24,Student,Smartphone,Yes,No
+70,18-24,Working Professional,Smartphone,No,No
+71,18-24,Student,Laptop/Computer,No,No
+72,18-24,Student,Laptop/Computer,No,No
+73,18-24,Student,Smartphone,No,No
+74,35-44,Working Professional,Laptop/Computer,No,No
+75,25-34,Student,Smartphone,No,No
+76,18-24,Student,Smartphone,No,No
+77,18-24,Student,Smartphone,No,No
+78,18-24,Student,Smartphone,No,No
+79,45-54,Student,Smartphone,Yes,No
+80,25-34,Working Professional,Smartphone,No,No
+81,25-34,Student,Smartphone,No,No
+82,25-34,Working Professional,Smartphone,Yes,Yes
+83,18-24,Student,Smartphone,Yes,No
+84,25-34,Student,Smartphone,No,No
+85,18-24,Student,Smartphone,Yes,No
+86,18-24,Student,Smartphone,Yes,Yes
+87,18-24,Student,Smartphone,No,No
+88,18-24,Student,Smartphone,No,Yes
+89,55+,Student,Smartphone,Yes,No
+90,25-34,Student,Laptop/Computer,No,No
+91,18-24,Student,Smartphone,No,Yes
+92,18-24,Student,Smartphone,Yes,No
+93,18-24,Student,Smartphone,No,No
+94,18-24,Student,Laptop/Computer,Yes,Yes
+95,18-24,Student,Laptop/Computer,No,No
+96,25-34,Student,Laptop/Computer,No,No
+97,18-24,Student,Smartphone,Yes,No
+98,18-24,Student,Smartphone,No,No
+99,18-24,Student,Smartphone,No,No
+100,18-24,Student,Smartphone,No,No
+101,18-24,Student,Smartphone,No,No
+102,18-24,Student,Smartphone,No,No
+103,18-24,Student,Smartphone,No,No
+104,18-24,Student,Smartphone,No,No
+105,18-24,Student,Smartphone,No,Yes
+106,18-24,Student,Laptop/Computer,Yes,No
+107,45-54,Student,Smartphone,No,No
+108,18-24,Student,Smartphone,Yes,Yes
+109,18-24,Student,Smartphone,Yes,Yes
+110,18-24,Student,Smartphone,Yes,No
+111,18-24,Freelancer,Smartphone,Yes,No
+112,18-24,Student,Smartphone,Yes,No
+113,18-24,Working Professional,Smartphone,Yes,No
+114,18-24,Student,Smartphone,Yes,No
+115,18-24,Student,Smartphone,No,No
+116,18-24,Student,Smartphone,No,Yes
+117,18-24,Student,Smartphone,Yes,No
+118,18-24,Student,Smartphone,No,No
+119,18-24,Student,Smartphone,No,No
+120,25-34,Student,Smartphone,No,No
+121,18-24,Working Professional,Laptop/Computer,Yes,No
+122,55+,Student,Smartphone,No,Yes
+123,18-24,Student,Smartphone,No,No
+124,18-24,Student,Smartphone,No,Yes
+125,18-24,Working Professional,Smartphone,Yes,Yes
+126,55+,Student,Smartphone,Yes,No
+127,18-24,Student,Smartphone,No,Yes
+128,18-24,Student,Laptop/Computer,No,Yes
+129,18-24,Student,Smartphone,No,No
+130,25-34,Student,Smartphone,No,No
+131,18-24,Student,Smartphone,No,No
+132,18-24,Working Professional,Smartphone,No,Yes
+133,25-34,Student,Smartphone,Yes,No
+134,18-24,Student,Smartphone,No,Yes
+135,25-34,Student,Smartphone,No,No
+136,18-24,Working Professional,Smartphone,No,Yes
+137,25-34,Student,Smartphone,No,Yes
+138,18-24,Student,Smartphone,No,No
+139,18-24,Working Professional,Smartphone,Yes,No
+140,25-34,Working Professional,Smartphone,No,Yes
+141,18-24,Student,Smartphone,No,No
+142,25-34,Student,Smartphone,No,Yes
+143,18-24,Student,Smartphone,No,No
+144,25-34,Working Professional,Laptop/Computer,Yes,Yes
+145,25-34,Student,Smartphone,Yes,No
+146,18-24,Student,Smartphone,No,No
+147,18-24,Student,Laptop/Computer,Yes,No
+148,18-24,Student,Laptop/Computer,No,No
+149,18-24,Working Professional,Smartphone,Yes,No
+150,18-24,Working Professional,Smartphone,No,No
+151,55+,Student,Smartphone,No,No
+152,25-34,Student,Smartphone,No,No
+153,18-24,Student,Smartphone,Yes,Yes
+154,18-24,Student,Smartphone,No,No
+155,18-24,Student,Smartphone,Yes,No
+156,18-24,Working Professional,Smartphone,No,Yes
+157,18-24,Student,Smartphone,No,Yes
+158,25-34,Student,Smartphone,No,No
+159,18-24,Student,Smartphone,Yes,No
+160,18-24,Student,Laptop/Computer,No,No
+161,18-24,Student,Smartphone,Yes,No
+162,18-24,Student,Smartphone,Yes,Yes
+163,25-34,Working Professional,Smartphone,No,No
+164,18-24,Student,Laptop/Computer,No,No
+165,18-24,Student,Smartphone,Yes,Yes
+166,18-24,Student,Smartphone,Yes,Yes
+167,25-34,Student,Smartphone,No,No
+168,18-24,Working Professional,Smartphone,Yes,No
+169,18-24,Student,Smartphone,Yes,No
+170,25-34,Working Professional,Smartphone,Yes,No
+171,25-34,Working Professional,Smartphone,Yes,Yes
+172,18-24,Student,Tablet/iPad,No,No
+173,25-34,Student,Smartphone,Yes,No
+174,25-34,Student,Smartphone,Yes,No
+175,18-24,Student,Smartphone,Yes,No
+176,25-34,Working Professional,Smartphone,No,No
+177,18-24,Student,Smartphone,Yes,No
+178,18-24,Student,Smartphone,Yes,Yes
+179,18-24,Student,Smartphone,No,No
+180,18-24,Student,Smartphone,No,No
+181,25-34,Student,Smartphone,No,No
+182,25-34,Student,Smartphone,Yes,No
+183,18-24,Student,Smartphone,No,No
+184,18-24,Student,Laptop/Computer,No,No
+185,18-24,Working Professional,Smartphone,No,No
+186,18-24,Student,Smartphone,No,No
+187,18-24,Student,Smartphone,No,No
+188,18-24,Student,Smartphone,Yes,Yes
+189,45-54,Student,Laptop/Computer,Yes,Yes
+190,18-24,Working Professional,Laptop/Computer,Yes,No
+191,18-24,Student,Smartphone,No,No
+192,18-24,Student,Laptop/Computer,Yes,Yes
+193,18-24,Student,Laptop/Computer,No,No
+194,18-24,Student,Smartphone,Yes,Yes
+195,18-24,Student,Smartphone,No,Yes
+196,18-24,Student,Smartphone,No,No
+197,18-24,Working Professional,Smartphone,Yes,Yes
+198,25-34,Student,Smartphone,No,Yes
+199,18-24,Student,Laptop/Computer,No,No
+0,18-24,Student,Laptop/Computer,Yes,No
+1,18-24,Student,Laptop/Computer,No,No
+2,25-34,Freelancer,Tablet/iPad,No,Yes
+3,18-24,Student,Smartphone,Yes,No
+4,18-24,Student,Smartphone,No,No
+5,18-24,Student,Smartphone,Yes,Yes
+6,18-24,Student,Smartphone,No,Yes
+7,18-24,Student,Smartphone,Yes,No
+8,18-24,Student,Smartphone,Yes,No
+9,18-24,Student,Smartphone,No,No
+10,18-24,Student,Smartphone,No,Yes
+11,18-24,Student,Laptop/Computer,No,No
+12,18-24,Student,Smartphone,No,No
+13,18-24,Student,Smartphone,Yes,No
+14,18-24,Student,Smartphone,Yes,No
+15,18-24,Student,Laptop/Computer,No,Yes
+16,18-24,Student,Laptop/Computer,No,Yes
+17,18-24,Student,Laptop/Computer,No,No
+18,18-24,Student,Smartphone,Yes,No
+19,18-24,Student,Smartphone,Yes,Yes
+20,18-24,Student,Smartphone,No,No
+21,18-24,Student,Smartphone,No,Yes
+22,18-24,Student,Smartphone,Yes,No
+23,18-24,Student,Smartphone,Yes,No
+24,18-24,Student,Laptop/Computer,No,No
+25,18-24,Student,Smartphone,No,No
+26,18-24,Student,Smartphone,No,No
+27,18-24,Student,Laptop/Computer,No,Yes
+28,18-24,Student,Smartphone,No,No
+29,18-24,Student,Smartphone,Yes,No
+30,18-24,Student,Smartphone,No,No
+31,18-24,Student,Smartphone,Yes,No
+32,18-24,Student,Smartphone,No,No
+33,18-24,Student,Smartphone,Yes,No
+34,18-24,Student,Smartphone,Yes,No
+35,18-24,Student,Laptop/Computer,No,No
+36,18-24,Student,Smartphone,No,No
+37,18-24,Working Professional,Tablet/iPad,Yes,Yes
+38,18-24,Student,Smartphone,No,Yes
+39,18-24,Student,Smartphone,No,No
+40,18-24,Student,Smartphone,Yes,No
+41,18-24,Student,Smartphone,No,No
+42,18-24,Student,Smartphone,Yes,No
+43,55+,Working Professional,Smartphone,Yes,No
+44,45-54,Working Professional,Laptop/Computer,Yes,No
+45,18-24,Student,Smartphone,No,Yes
+46,18-24,Working Professional,Smartphone,No,No
+47,18-24,Student,Smartphone,No,Yes
+48,18-24,Student,Laptop/Computer,No,No
+49,18-24,Student,Smartphone,Yes,No
+50,18-24,Student,Smartphone,Yes,No
+51,45-54,Working Professional,Smartphone,No,No
+52,35-44,Working Professional,Smartphone,No,No
+53,18-24,Student,Smartphone,Yes,No
+54,18-24,Student,Smartphone,No,No
+55,18-24,Student,Laptop/Computer,No,No
+56,35-44,Working Professional,Smartphone,No,No
+57,55+,Working Professional,Smartphone,No,No
+58,18-24,Student,Laptop/Computer,No,No
+59,18-24,Student,Smartphone,Yes,No
+60,18-24,Student,Smartphone,Yes,Yes
+61,18-24,Student,Smartphone,Yes,No
+62,18-24,Student,Smartphone,No,No
+63,45-54,Working Professional,Laptop/Computer,No,No
+64,18-24,Student,Smartphone,Yes,No
+65,18-24,Student,Laptop/Computer,No,Yes
+66,18-24,Student,Smartphone,Yes,No
+67,18-24,Student,Laptop/Computer,No,No
+68,18-24,Student,Smartphone,Yes,No
+69,18-24,Student,Smartphone,No,No
+70,45-54,Working Professional,Smartphone,No,No
+71,18-24,Working Professional,Smartphone,Yes,Yes
+72,18-24,Student,Smartphone,Yes,Yes
+73,18-24,Student,Smartphone,Yes,No
+74,18-24,Student,Smartphone,Yes,No
+75,18-24,Student,Smartphone,Yes,No
+76,18-24,Student,Smartphone,Yes,No
+77,18-24,Student,Smartphone,No,Yes
+78,18-24,Student,Smartphone,No,No
+79,18-24,Student,Smartphone,Yes,Yes
+80,25-34,Working Professional,Smartphone,Yes,No
+81,25-34,Working Professional,Smartphone,Yes,Yes
+82,18-24,Student,Smartphone,No,No
+83,18-24,Student,Smartphone,No,No
+84,18-24,Student,Smartphone,Yes,No
+85,18-24,Student,Smartphone,No,No
+86,18-24,Student,Smartphone,Yes,Yes
+87,18-24,Student,Smartphone,No,Yes
+88,18-24,Student,Smartphone,Yes,No
+89,18-24,Student,Smartphone,No,No
+90,18-24,Student,Smartphone,Yes,Yes
+91,18-24,Student,Smartphone,No,Yes
+92,18-24,Student,Smartphone,No,No
+93,18-24,Student,Smartphone,No,No
+94,18-24,Student,Smartphone,Yes,Yes
+95,18-24,Student,Laptop/Computer,Yes,No
+96,18-24,Student,Smartphone,Yes,Yes
+97,18-24,Student,Laptop/Computer,Yes,No
+98,35-44,Working Professional,Laptop/Computer,No,No
+99,18-24,Student,Smartphone,Yes,No
+100,18-24,Student,Smartphone,Yes,No
+101,18-24,Student,Smartphone,No,No
+102,18-24,Student,Smartphone,Yes,No
+103,18-24,Student,Smartphone,Yes,No
+104,45-54,Working Professional,Laptop/Computer,No,No
+105,18-24,Student,Smartphone,No,No
+106,18-24,Student,Smartphone,Yes,No
+107,55+,Freelancer,Laptop/Computer,No,No
+108,18-24,Student,Smartphone,Yes,Yes
+109,45-54,Working Professional,Smartphone,Yes,No

@@ -1,0 +1,14 @@
+id_plataforma,nombre_plataforma,tipo_contenido,formato_principal,anio_lanzamiento,indice_impacto_rsph
+1,Facebook,Social,Mixto,2004,-12
+2,Instagram,Imagen,Foto/Vídeo,2010,-68
+3,LinkedIn,Profesional,Texto/Imagen,2003,-5
+4,Pinterest,Imagen,Foto,2010,-3
+5,Reddit,Foro,Texto,2005,2
+6,Snapchat,Efímero,Foto/Vídeo,2011,-40
+7,Spotify,Audio,Música/Podcast,2006,15
+8,Telegram,Mensajería,Texto/Audio,2013,12
+9,TikTok,Vídeo,Vídeo corto,2018,-52
+10,Twitch,Streaming,Vídeo en vivo,2011,5
+11,Whatsapp,Mensajería,Texto/Audio,2009,10
+12,X,Microblog,Texto,2006,-8
+13,YouTube,Video,Vídeo largo,2005,-20

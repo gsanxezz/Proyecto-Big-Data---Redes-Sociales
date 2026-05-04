@@ -1,0 +1,11 @@
+id_geografia,pais,continente,region_oms,nivel_desarrollo,penetracion_internet,adopcion_smartphone
+1,España,Europa,EUR,Desarrollado,94.5,87.2
+2,Estados Unidos,América del Norte,AMR,Desarrollado,91.8,82.4
+3,Reino Unido,Europa,EUR,Desarrollado,96.0,83.1
+4,Alemania,Europa,EUR,Desarrollado,93.2,81.5
+5,Francia,Europa,EUR,Desarrollado,92.3,80.9
+6,Brasil,América del Sur,AMR,Emergente,81.3,72.6
+7,México,América del Norte,AMR,Emergente,76.5,68.3
+8,India,Asia,SEARO,Emergente,52.4,60.1
+9,Australia,Oceanía,WPRO,Desarrollado,91.5,84.0
+10,Japón,Asia,WPRO,Desarrollado,83.4,72.8

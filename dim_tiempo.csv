@@ -1,0 +1,24 @@
+id_tiempo,anio,trimestre,mes,periodo_etapa_rrss,es_pandemia,decada
+1,2004,Q1,Enero,Pre-RRSS,False,2000s
+2,2005,Q1,Enero,Pre-RRSS,False,2000s
+3,2006,Q1,Enero,Emergencia,False,2000s
+4,2007,Q1,Enero,Emergencia,False,2000s
+5,2008,Q1,Enero,Emergencia,False,2000s
+6,2009,Q1,Enero,Emergencia,False,2000s
+7,2010,Q1,Enero,Crecimiento,False,2010s
+8,2011,Q1,Enero,Crecimiento,False,2010s
+9,2012,Q1,Enero,Inflexión,False,2010s
+10,2013,Q1,Enero,Inflexión,False,2010s
+11,2014,Q1,Enero,Consolidación,False,2010s
+12,2015,Q1,Enero,Consolidación,False,2010s
+13,2016,Q1,Enero,Consolidación,False,2010s
+14,2017,Q1,Enero,Consolidación,False,2010s
+15,2018,Q1,Enero,TikTok Era,False,2010s
+16,2019,Q1,Enero,TikTok Era,False,2010s
+17,2020,Q2,Abril,Pandemia,True,2020s
+18,2021,Q1,Enero,Pandemia,True,2020s
+19,2022,Q1,Enero,Post-Pandemia,False,2020s
+20,2023,Q1,Enero,Post-Pandemia,False,2020s
+21,2024,Q1,Enero,Regulación,False,2020s
+22,2025,Q1,Enero,Regulación,False,2020s
+23,2026,Q1,Enero,Regulación,False,2020s
